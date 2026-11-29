@@ -48,6 +48,10 @@ Provided by CharmCore: the `Debug.DebugMode` setting (off by default) places the
 
 - Looked up by exact prefab name; a game update that renames the prefab needs a mod update.
 
+## Held description
+
+`GoldenCoinCharm.Description` returns `Domain/HeadsOrTailsText.Describe`; CharmCore shows it while the valuable is held. Needs a CharmCore build that has `Charm.Description`.
+
 ## Runtime hygiene
 
 - **References and level state:** nothing needed. The only static fields are the charm and a `System.Random`; neither is a game object and neither depends on the level. No per-level state exists.

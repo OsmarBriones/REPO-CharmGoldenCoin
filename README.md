@@ -10,6 +10,8 @@ Heads or Tails: when you are about to take damage a coin is flipped: heads and y
 2. From then on, every time something is about to hurt you, a coin is flipped. Heads: the hit does nothing to you and the coin is untouched. Tails: you take the hit as usual and the coin loses some of its value.
 3. Take the valuable out of the pocket and the power stops.
 
+Not sure what it does? Hold the Golden Coin and a short description appears at the bottom of the screen.
+
 ## Features
 
 - **Heads or Tails:** each hit you are about to take is a coin flip (50% by default): heads cancels it completely, even a hit that would have killed you; tails lets it land and wears the coin.
