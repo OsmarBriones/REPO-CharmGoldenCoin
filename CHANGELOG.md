@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.0] - 2026-12-03
 
 ### Added
 - Heads or Tails: while the Golden Coin is in your pocket, every hit you are about to take flips it. Heads cancels the hit, even a lethal one; tails lets it land and wears the coin (15%).
