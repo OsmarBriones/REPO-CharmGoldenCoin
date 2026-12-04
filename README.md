@@ -1,14 +1,20 @@
 # Charm Golden Coin
 
-Heads or Tails: when you are about to take damage a coin is flipped: heads and you take none, tails and you take it and the coin wears.
+Heads or Tails: while the Golden Coin is in your pocket, every hit you are about to take flips it: heads and you take no damage, tails and you take it and the coin wears.
 
 > **Everyone in the lobby must install this mod, together with Pockets and CharmCore.** The power changes what your own character can do and its state shows on your inventory slot, so friends without the mods would see an empty slot and be unable to use the pocket.
+
+## Preview
+
+![Gameplay Preview](https://raw.githubusercontent.com/OsmarBriones/REPO-CharmGoldenCoin/master/assets/preview.gif)
+
+*The captions and the pause on each flip are added to the recording to explain it; the game does not show them. The waits between shots are fast-forwarded.*
 
 ## How to Use
 
 1. Find the **Golden Coin** valuable and store it in a free inventory slot with [Pockets](https://thunderstore.io/c/repo/p/OsmarBriones/Pockets/) (grab it, press the slot key).
 2. From then on, every time something is about to hurt you, a coin is flipped. Heads: the hit does nothing to you and the coin is untouched. Tails: you take the hit as usual and the coin loses some of its value.
-3. Take the valuable out of the pocket and the power stops.
+3. Take the Golden Coin out of the pocket and the power stops.
 
 Not sure what it does? Hold the Golden Coin and a short description appears at the bottom of the screen.
 
@@ -16,7 +22,7 @@ Not sure what it does? Hold the Golden Coin and a short description appears at t
 
 - **Heads or Tails:** each hit you are about to take is a coin flip (50% by default): heads cancels it completely, even a hit that would have killed you; tails lets it land and wears the coin.
 - **No pause:** there is no cooldown, every hit is flipped.
-- **It costs the valuable:** each use wears away a share of its value, and a worn-out valuable breaks.
+- **It costs the coin:** each tails wears away a share of the Golden Coin's value, and a worn-out coin breaks. Heads costs nothing.
 - **Everything is configurable:** wear, the chance of heads and the short protection after a heads. The host's choices apply to everyone.
 
 ## Requirements

@@ -3,10 +3,8 @@
 ## [Unreleased]
 
 ### Added
-- Holding the Golden Coin shows what it does at the bottom of the screen, with the settings the host chose.
-- Heads or Tails: when you are about to take damage a coin is flipped: heads and you take none, tails and you take it and the coin wears.
-- Settings `HeadsChancePercent` (0 to 100, default 50) and `HeadsInvincibleSeconds` (0 to 5, default 0.5).
-- `Debug.DebugMode` (off by default): puts the Golden Coin on the floor at the start of each level and writes detailed logs.
-
-### Changed
-- Runtime hygiene pass: guarded the debug logs in the hurt handler; no per-level state, nothing else to change.
+- Heads or Tails: while the Golden Coin is in your pocket, every hit you are about to take flips it. Heads cancels the hit, even a lethal one; tails lets it land and wears the coin (15%).
+- A cancelled hit gives half a second of protection, so one attack is not flipped over and over.
+- Hold the Golden Coin to read what it does.
+- Settings the host controls for everyone: chance of heads (50%), protection after heads and how much the coin wears.
+- `DebugMode` and `SpawnNow` to place a Golden Coin in front of you for testing.
